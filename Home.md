@@ -1,1 +1,3 @@
-Welcome to the textdungeon wiki!
+치트키
+
+게임중 gold 입력시 +5000골드
